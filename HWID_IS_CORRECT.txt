@@ -1,0 +1,156 @@
+public class 345909FC
+
+>	mscorlib.dll!System.Reflection.RuntimeMethodInfo.Invoke(object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, object[] parameters, System.Globalization.CultureInfo culture) (IL=0x0000, Native=0x0526EB78+0x48)
+
+			using (SHA1Managed sha1Managed = new SHA1Managed())
+			{
+				byte[] array = sha1Managed.ComputeHash(p);
+				uint num = (uint)(((int)array[0] << 24) | ((int)array[1] << 16) | ((int)array[2] << 8) | (int)array[3]);
+				num &= 4294967292U;  // last 2 bits 00
+				num |= (uint)(type & HardwareID.BlockType.Hdd);
+
+		private enum BlockType
+		{
+			// Token: 0x04000255 RID: 597
+			Cpu,
+			// Token: 0x04000256 RID: 598
+			Host,
+			// Token: 0x04000257 RID: 599
+			Mac,
+			// Token: 0x04000258 RID: 600
+			Hdd
+		}
+
+public bool IsCorrect(byte[] p)
+{
+	if (p.Length == 0 || (p.Length & 3) != 0)
+	{
+		return false;
+	}
+	bool[] array = new bool[4];
+	bool[] array2 = new bool[4];
+	foreach (uint num in this._blocks)
+	{
+		array2[(int)(num & 3U)] = true;
+		for (int i = 0; i < p.Length; i += 4)
+		{
+			uint num2 = BitConverter.ToUInt32(p, i);
+			if (num == num2)
+			{
+				array[(int)(num & 3U)] = true;
+				break;
+			}
+		}
+	}
+	if (!array[0])
+	{
+		return false;
+	}
+	int num3 = 0;
+	int num4 = 0;
+	for (int j = 0; j < 4; j++)
+	{
+		if (array2[j])
+		{
+			num4++;
+		}
+		if (array[j])
+		{
+			num3++;
+		}
+	}
+	return num3 == num4 || num3 >= 3;
+}
+
+FACE000F
+0F00CEFA
+40
+40000000
+
+			num = 4207804431U;
+			if (num != 0U)
+			{
+				byte[] array = new byte[8];
+				Marshal.Copy(new IntPtr(instance + (long)((ulong)(-87162871))), array, 0, array.Length);
+				byte[] array2 = new byte[64];
+				Marshal.Copy(new IntPtr(instance + (long)((ulong)num)), array2, 0, array2.Length);
+				array2 = new CipherRC5(array).Decrypt(array2);
+				byte[] array3 = new byte[-87162864];
+				Array.Copy(array2, 0, array3, 0, array3.Length);
+				if (!this.HWID.IsCorrect(array3))
+				{
+					Core.ShowMessage("This application cannot be executed on this computer.");
+					return false;
+				}
+			}
+
+size 0x10 = 16 decimal
+
+715B8030  - E9 7380D896     JMP 083400A8
+"   at VMProtectNoDelegates.MainForm.PatchHashAlgorith_ComputeHash() in d:\Projects2021-2024\NET\VMProtectNoDelegates\VMProtectNoDelegates\MainForm.cs:line 460"
+
+a 715B8030
+30805B71
+
+71218A00  30 80 5B 71                                      0€[q
+
+
+715B8030  - E9 7380AF93     JMP 050B00A8
+715B8035    53              PUSH EBX
+715B8030  ^\EB FB           JMP SHORT 715B802D                       ; mscorlib.715B802D
+
+
+
+715B8030    90              NOP
+715B8031    90              NOP
+
+715B8030  ^\EB FA           JMP SHORT 715B802C                       ; mscorlib.715B802C
+
+
+
+
+715B8030  ^\EB F9           JMP SHORT 715B802B                       ; mscorlib.715B802B
+
+
+
+
+715B8025    CC              INT3
+715B8026    CC              INT3
+715B8027    CC              INT3
+715B8028    CC              INT3
+715B8029    CC              INT3
+715B802A    CC              INT3
+715B802B  - E9 7880AF93     JMP 050B00A8
+715B8030  ^ EB F9           JMP SHORT 715B802B                       ; mscorlib.715B802B
+
+JMP 079600A8
+
+
+
+715B8030    55              PUSH EBP
+715B8031    8BEC            MOV EBP,ESP
+715B8033    57              PUSH EDI
+715B8034    56              PUSH ESI
+715B8035    53              PUSH EBX
+715B8036    83EC 10         SUB ESP,0x10
+715B8039    33C0            XOR EAX,EAX
+715B803B    8945 EC         MOV DWORD PTR SS:[EBP-0x14],EAX
+715B803E    8945 F0         MOV DWORD PTR SS:[EBP-0x10],EAX
+
+715B8030  ^\EB F9           JMP SHORT 715B802B                       ; mscorlib.715B802B
+715B8032    EC              IN AL,DX                                 ; I/O command
+715B8033    57              PUSH EDI
+715B8034    56              PUSH ESI
+715B8035    53              PUSH EBX
+EB F9EC575653
+
+715B8030  - E9 73806396     JMP 07BF00A8
+
+
+
+
+		_pos	0xA2992D18	int
+
+
+182D99A2
+

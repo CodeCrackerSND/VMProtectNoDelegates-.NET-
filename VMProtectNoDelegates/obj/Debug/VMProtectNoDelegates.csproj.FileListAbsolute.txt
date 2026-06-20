@@ -1,0 +1,10 @@
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\obj\Debug\VMProtectNoDelegates.csprojResolveAssemblyReference.cache
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\obj\Debug\VMProtectNoDelegates.MainForm.resources
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\obj\Debug\VMProtectNoDelegates.csproj.GenerateResource.Cache
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\bin\Debug\VMProtectNoDelegates.exe.config
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\bin\Debug\VMProtectNoDelegates.exe
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\bin\Debug\VMProtectNoDelegates.pdb
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\bin\Debug\0Harmony.dll
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\bin\Debug\dnli1.dll
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\obj\Debug\VMProtectNoDelegates.exe
+D:\ProjectNew\NET\VMProtectNoDelegatesFixed2\VMProtectNoDelegates\obj\Debug\VMProtectNoDelegates.pdb
